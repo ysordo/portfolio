@@ -937,8 +937,12 @@
 
         .timeline-dot,
         .timeline-item:nth-child(even) .timeline-dot {
-          left: 20px;
+          left: -61px;
           right: auto;
+        }
+        .timeline:hover :has(.timeline-dot,
+        .timeline-item:nth-child(even) .timeline-dot) {
+          transform: scale(1);
         }
 
         .nav-links {
